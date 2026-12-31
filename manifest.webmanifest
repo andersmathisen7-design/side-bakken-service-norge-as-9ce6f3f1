@@ -1,0 +1,25 @@
+{
+  "name": "Bakken Service Norge AS",
+  "short_name": "Bakken",
+  "description": "Hage, steinlegging, murer, drenering og snekkerarbeid i Oslo-området. Vi tar både små og store prosjekter i uteområdet.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2f4a34",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
